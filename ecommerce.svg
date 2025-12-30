@@ -1,0 +1,41 @@
+<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="ecomGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#667eea;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Background gradient -->
+  <rect width="400" height="300" fill="url(#ecomGradient)"/>
+  
+  <!-- Shopping cart icon -->
+  <g transform="translate(200, 80)">
+    <!-- Cart circle -->
+    <circle cx="0" cy="0" r="60" fill="rgba(255,255,255,0.15)" stroke="rgba(255,255,255,0.3)" stroke-width="2"/>
+    
+    <!-- Cart handle -->
+    <path d="M -30 -10 Q -50 -40 -20 -50" fill="none" stroke="rgba(255,255,255,0.8)" stroke-width="3" stroke-linecap="round"/>
+    <path d="M 30 -10 Q 50 -40 20 -50" fill="none" stroke="rgba(255,255,255,0.8)" stroke-width="3" stroke-linecap="round"/>
+    
+    <!-- Cart body -->
+    <rect x="-35" y="-8" width="70" height="45" rx="5" fill="none" stroke="rgba(255,255,255,0.9)" stroke-width="2.5"/>
+    
+    <!-- Cart items -->
+    <rect x="-25" y="0" width="12" height="25" fill="rgba(255,255,255,0.6)" rx="2"/>
+    <rect x="-5" y="-5" width="12" height="30" fill="rgba(255,255,255,0.7)" rx="2"/>
+    <rect x="15" y="2" width="12" height="23" fill="rgba(255,255,255,0.6)" rx="2"/>
+  </g>
+  
+  <!-- Decorative elements -->
+  <circle cx="60" cy="60" r="8" fill="rgba(255,255,255,0.2)"/>
+  <circle cx="340" cy="250" r="6" fill="rgba(255,255,255,0.15)"/>
+  <circle cx="80" cy="240" r="5" fill="rgba(255,255,255,0.2)"/>
+  <circle cx="320" cy="80" r="7" fill="rgba(255,255,255,0.15)"/>
+  
+  <!-- Floating elements -->
+  <g opacity="0.3">
+    <rect x="50" y="170" width="30" height="25" rx="3" fill="rgba(255,255,255,0.3)"/>
+    <rect x="320" y="150" width="30" height="25" rx="3" fill="rgba(255,255,255,0.3)"/>
+  </g>
+</svg>

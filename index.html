@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zulqarnain Shakir - Professional Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">ZS</div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Hi, I'm Zulqarnain Shakir</h1>
+            <p class="hero-subtitle">Full Stack Developer & Creative Designer</p>
+            <p class="hero-description">Building amazing digital experiences with modern technologies</p>
+            <a href="#contact" class="btn btn-primary">Get In Touch</a>
+        </div>
+        <div class="hero-animation">
+            <div class="profile-image">
+                <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                    <!-- Avatar circle background -->
+                    <circle cx="100" cy="100" r="95" fill="none" stroke="url(#grad)" stroke-width="3"/>
+                    <defs>
+                        <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#f093fb;stop-opacity:1" />
+                        </linearGradient>
+                    </defs>
+                    <!-- Head -->
+                    <circle cx="100" cy="70" r="30" fill="#667eea"/>
+                    <!-- Body -->
+                    <ellipse cx="100" cy="140" rx="35" ry="40" fill="#764ba2"/>
+                    <!-- Shoulder line -->
+                    <line x1="65" y1="115" x2="135" y2="115" stroke="#f093fb" stroke-width="2" opacity="0.5"/>
+                </svg>
+            </div>
+            <div class="animated-shape"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="developer.svg" alt="Developer Illustration" class="dev-illustration">
+                </div>
+                <div class="about-text">
+                    <div class="skills-grid">
+                        <div class="skill-item">
+                            <i class="fas fa-code"></i>
+                            <h3>Web Development</h3>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-paint-brush"></i>
+                            <h3>UI/UX Design</h3>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-database"></i>
+                            <h3>Database Design</h3>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-mobile-alt"></i>
+                            <h3>Responsive Design</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">Services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-image">
+                        <img src="design.svg" alt="Web Design" class="service-illustration">
+                    </div>
+                    <h3>Web Design</h3>
+                    <p>Creating responsive and beautiful website designs that engage users and drive conversions.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-image">
+                        <img src="code.svg" alt="Web Development" class="service-illustration">
+                    </div>
+                    <h3>Web Development</h3>
+                    <p>Building fast, secure, and scalable web applications using modern technologies.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Mobile Optimization</h3>
+                    <p>Ensuring your website performs perfectly on all devices and screen sizes.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <h3>SEO Optimization</h3>
+                    <p>Improving visibility and ranking on search engines to drive organic traffic.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Analytics & Performance</h3>
+                    <p>Monitoring and optimizing website performance for better user experience.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3>24/7 Support</h3>
+                    <p>Providing continuous support and maintenance for your digital projects.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <h2 class="section-title">Portfolio</h2>
+            <div class="portfolio-slider">
+                <div class="slider-wrapper">
+                    <div class="portfolio-cards">
+                        <div class="portfolio-card">
+                            <div class="card-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                                <img src="ecommerce.svg" alt="E-Commerce" class="card-illustration">
+                            </div>
+                            <div class="card-content">
+                                <h3>E-Commerce Platform</h3>
+                                <p>Full-stack e-commerce solution with payment integration and inventory management.</p>
+                                <div class="card-tags">
+                                    <span>React</span>
+                                    <span>Node.js</span>
+                                    <span>MongoDB</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="portfolio-card">
+                            <div class="card-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                                <img src="social-dashboard.svg" alt="Social Dashboard" class="card-illustration">
+                            </div>
+                            <div class="card-content">
+                                <h3>Social Media Dashboard</h3>
+                                <p>Real-time analytics dashboard for social media management and insights.</p>
+                                <div class="card-tags">
+                                    <span>Vue.js</span>
+                                    <span>Firebase</span>
+                                    <span>Chart.js</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="portfolio-card">
+                            <div class="card-image" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                                <img src="task-management.svg" alt="Task Management" class="card-illustration">
+                            </div>
+                            <div class="card-content">
+                                <h3>Task Management App</h3>
+                                <p>Collaborative task management application with real-time updates and notifications.</p>
+                                <div class="card-tags">
+                                    <span>Angular</span>
+                                    <span>Express</span>
+                                    <span>WebSocket</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="portfolio-card">
+                            <div class="card-image" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">
+                                <img src="fitness-tracker.svg" alt="Fitness Tracker" class="card-illustration">
+                            </div>
+                            <div class="card-content">
+                                <h3>Fitness Tracker</h3>
+                                <p>Mobile-first fitness tracking application with workout plans and progress tracking.</p>
+                                <div class="card-tags">
+                                    <span>React Native</span>
+                                    <span>Firebase</span>
+                                    <span>Stripe</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="portfolio-card">
+                            <div class="card-image" style="background: linear-gradient(135deg, #26c281 0%, #2ecc71 100%);">
+                                <img src="real-estate.svg" alt="Real Estate Platform" class="card-illustration">
+                            </div>
+                            <div class="card-content">
+                                <h3>Real Estate Platform</h3>
+                                <p>Property listing platform with virtual tours, price analysis, and investor tools.</p>
+                                <div class="card-tags">
+                                    <span>Next.js</span>
+                                    <span>PostgreSQL</span>
+                                    <span>Mapbox</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="slider-btn prev-btn" onclick="slidePortfolio(-1)">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <button class="slider-btn next-btn" onclick="slidePortfolio(1)">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="info-content">
+                            <h4>Phone</h4>
+                            <p>+92 300 00000</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="info-content">
+                            <h4>Email</h4>
+                            <p>zulqarnain@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="info-content">
+                            <h4>Location</h4>
+                            <p>Karachi, Pakistan</p>
+                        </div>
+                    </div>
+                </div>
+                <form id="contactForm" class="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="name" placeholder="Your Name" required>
+                        <span class="error-msg"></span>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" placeholder="Your Email" required>
+                        <span class="error-msg"></span>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="subject" placeholder="Subject" required>
+                        <span class="error-msg"></span>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" placeholder="Your Message" rows="5" required></textarea>
+                        <span class="error-msg"></span>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                    <div id="formMessage" class="form-message"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Zulqarnain Shakir. All rights reserved.</p>
+            <p>Designed & Developed with <i class="fas fa-heart"></i> by Zulqarnain Shakir</p>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html> <a href="#" class="social-link"><i
+                                    class="fab fa-instagram"></i></a>
+</div>
+</div>
+<form id="contactForm" class="contact-form">
+    <div class="form-group">
+        <input type="text" id="name" placeholder="Your Name" required>
+        <span class="error-msg"></span>
+    </div>
+    <div class="form-group">
+        <input type="email" id="email" placeholder="Your Email" required>
+        <span class="error-msg"></span>
+    </div>
+    <div class="form-group">
+        <input type="text" id="subject" placeholder="Subject" required>
+        <span class="error-msg"></span>
+    </div>
+    <div class="form-group">
+        <textarea id="message" placeholder="Your Message" rows="5" required></textarea>
+        <span class="error-msg"></span>
+    </div>
+    <button type="submit" class="btn btn-primary">Send
+                            Message</button>
+    <div id="formMessage" class="form-message"></div>
+</form>
+</div>
+</div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+    <div class="container">
+        <p>&copy; 2025 Zulqarnain Shakir. All rights reserved.</p>
+        <p>Designed & Developed with <i class="fas fa-heart"></i> by Zulqarnain Shakir</p>
+    </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+<script src="script.js"></script>
+</body>
+
+</html>

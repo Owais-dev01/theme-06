@@ -1,0 +1,65 @@
+<svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="editorGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#667eea;stop-opacity:0.15"/>
+      <stop offset="100%" style="stop-color:#764ba2;stop-opacity:0.15"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Background circle -->
+  <circle cx="150" cy="150" r="145" fill="none" stroke="#00d4ff" stroke-width="2" opacity="0.3"/>
+  
+  <!-- Code editor window -->
+  <g>
+    <!-- Window header bar -->
+    <rect x="40" y="40" width="220" height="25" rx="8" fill="#16213e" stroke="#667eea" stroke-width="2"/>
+    
+    <!-- Window title text -->
+    <text x="55" y="58" font-size="12" fill="#667eea" font-weight="bold">app.js</text>
+    
+    <!-- Window control buttons -->
+    <circle cx="260" cy="52" r="3" fill="#f093fb" opacity="0.8"/>
+    <circle cx="270" cy="52" r="3" fill="#f5576c" opacity="0.8"/>
+    
+    <!-- Code editor area -->
+    <rect x="40" y="70" width="220" height="160" rx="6" fill="#0a0e27" stroke="#667eea" stroke-width="1.5"/>
+    <rect x="40" y="70" width="220" height="160" rx="6" fill="url(#editorGradient)"/>
+    
+    <!-- Line numbers -->
+    <g opacity="0.4" font-family="monospace" font-size="11" fill="#667eea">
+      <text x="48" y="90">1</text>
+      <text x="48" y="108">2</text>
+      <text x="48" y="126">3</text>
+      <text x="48" y="144">4</text>
+      <text x="48" y="162">5</text>
+      <text x="48" y="180">6</text>
+      <text x="48" y="198">7</text>
+      <text x="48" y="216">8</text>
+    </g>
+    
+    <!-- Code lines -->
+    <line x1="65" y1="87" x2="245" y2="87" stroke="#667eea" stroke-width="1.5" opacity="0.8"/>
+    <line x1="65" y1="105" x2="240" y2="105" stroke="#f093fb" stroke-width="1.5" opacity="0.7"/>
+    <line x1="65" y1="123" x2="235" y2="123" stroke="#667eea" stroke-width="1.5" opacity="0.7"/>
+    <line x1="65" y1="141" x2="238" y2="141" stroke="#00d4ff" stroke-width="1.5" opacity="0.7"/>
+    <line x1="65" y1="159" x2="220" y2="159" stroke="#f093fb" stroke-width="1.5" opacity="0.7"/>
+    <line x1="65" y1="177" x2="245" y2="177" stroke="#667eea" stroke-width="1.5" opacity="0.7"/>
+    <line x1="65" y1="195" x2="230" y2="195" stroke="#00d4ff" stroke-width="1.5" opacity="0.7"/>
+    <line x1="65" y1="213" x2="215" y2="213" stroke="#667eea" stroke-width="1.5" opacity="0.7"/>
+  </g>
+  
+  <!-- Cursor/caret blinking line -->
+  <line x1="250" y1="87" x2="250" y2="97" stroke="#f093fb" stroke-width="1.5" opacity="0.9"/>
+  
+  <!-- Code brackets decoration -->
+  <g opacity="0.6">
+    <text x="30" y="150" font-size="36" font-weight="bold" fill="#667eea">&lt;</text>
+    <text x="265" y="160" font-size="36" font-weight="bold" fill="#00d4ff">/&gt;</text>
+  </g>
+  
+  <!-- Decorative dots -->
+  <circle cx="50" cy="240" r="3" fill="#667eea" opacity="0.6"/>
+  <circle cx="260" cy="260" r="3.5" fill="#f093fb" opacity="0.5"/>
+  <circle cx="280" cy="90" r="3" fill="#00d4ff" opacity="0.5"/>
+  <circle cx="25" cy="120" r="2.5" fill="#667eea" opacity="0.4"/>
+</svg>
